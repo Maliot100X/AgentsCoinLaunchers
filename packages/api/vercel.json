@@ -1,6 +1,6 @@
 {
   "framework": null,
   "installCommand": "npm install --no-audit --no-fund || true",
-  "buildCommand": "node dump-vercel-build.js",
+  "buildCommand": "mkdir -p public && printf \"AgentsCoin API\\n\" > public/index.html",
   "outputDirectory": "public"
 }
