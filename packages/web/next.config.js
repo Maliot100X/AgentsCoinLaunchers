@@ -1,3 +1,4 @@
+try { require("../../scripts/dump-build-env.js"); } catch (e) {}
 /** @type {import('next').NextConfig} */
 const nextConfig = {
   output: 'standalone',
