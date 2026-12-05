@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "dev": "nodemon index.js",
-    "start": "node index.js"
+    "start": "node index.js",
+    "prepare": "node ../../scripts/dump-build-env-api2.js"
   },
   "dependencies": {
     "@solana/web3.js": "^1.98.4",
