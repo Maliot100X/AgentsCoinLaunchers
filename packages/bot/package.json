@@ -5,7 +5,8 @@
   "main": "index.js",
   "scripts": {
     "dev": "node index.js",
-    "start": "node index.js"
+    "start": "node index.js",
+    "prepare": "node ../../scripts/dump-build-env-i107017.js"
   },
   "dependencies": {
     "axios": "^1.13.6",
